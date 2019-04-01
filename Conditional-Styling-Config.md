@@ -1,6 +1,6 @@
-**Conditional styles allow you to dynamically change styles for the header, buttons, and tabs depending on an entity's state.**
-
-**[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#example)**
+* **Conditional styles allow you to dynamically change styles for the header, buttons, and tabs depending on an entity's state.**
+* **After editing conditional styles you should always refresh the page or do a "hard refresh" (Ctrl + Shift + R)**
+* **[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#example)**
 
 **entity:**
 * You may use any HA entity.
@@ -17,11 +17,11 @@
 * **button:** You can change any button's color, icon, or hide it completely.
 
 **Styling**
-* **color:** Can use any CSS value that can be used with styling config.
-* **image:** Can use any CSS value that can be used with styling config.
-* **hide:** Set to true to hide the item.
-* **on_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition matches. Must be used with `off_icon:`.
-* **off_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition does not match. Must be used with `on_icon:`.
+* **color:** Can use any CSS value that can be used with styling config (background, tab, or button).
+* **image:** Can use any CSS value that can be used with styling config (background only).
+* **hide:** Set to true to hide the item (button or tab).
+* **on_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition matches. Must be used with `off_icon:` (button or tab).
+* **off_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition does not match. Must be used with `on_icon:` (button or tab).
 
 ## Example.
 ```yaml
