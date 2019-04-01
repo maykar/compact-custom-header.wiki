@@ -1,4 +1,4 @@
-### All style configuration is done in yaml/raw edit mode or from your [HA theme yaml](https://github.com/maykar/compact-custom-header/wiki/_new#theme-variables).
+### All style configuration is done in yaml/raw edit mode or from your [HA theme](https://github.com/maykar/compact-custom-header/wiki/_new#theme-variables).
 |NAME|DESCRIPTION|
 |-|-|
 |background_color|Change the header's background color. Uses any CSS that can be used with the CSS [background-color property](https://www.w3schools.com/cssref/pr_background-color.asp). This option must be set manually in yaml code (raw editor). Examples: `background_color: "#000"` or even `background_color: transparent`.
@@ -13,13 +13,13 @@
 
 ### Notes on styling config:
 * **You may use any [valid CSS for colors](https://www.w3schools.com/cssref/pr_text_color.asp).**
-* **If using hex colors `#ffffff` be su`e to en`lose in quotes `"#ffffff"`.** ` **You ca` use styling in your exceptions as well and have seperate themes per user/device.**
+* **If using hex colors `#ffffff` be sure to enclose in quotes `"#ffffff"`.** 
+* **You can use styling in your exceptions as well and have separate themes per user/device.**
 
-### Ugly screenshot to illustrate. The code below the screenshot is what was used.
-<img src="https://i.imgur.com/t6VMKHf.png" width="400px">
+<img src="https://i.imgur.com/t6VMKHf.png" width="400px"><br>
+**Ugly example to illustrate. The example below is the code that was used to make it.**
 
-<details>
-  <summary><b>Styling Example YAML:</b></summary>
+**Styling Example:**
   
 ```yaml
 - type: 'custom:compact-custom-header'
@@ -47,14 +47,13 @@
   date_locale: en-gb
   main_config: true
 ```
-</details>
 
 ## Theme Variables
 You can also style CCH from your HA theme's YAML to make it easier to share and make it lighter on your lovelace config. All styling options are available with the exception of single tab colors. Options set in the config of the card will override these options.
 
-<details>
-  <summary><b>Theme Variables Example:</b></summary>
-The color and image values are just examples. All options default to HA's default values if not set here or in config.
+**Theme Variables Example:**<br>
+The color and image values are just examples.<br>
+All options default to HA's default values if not set here or in config.
 
 ```yaml
   cch-background-color: transparent
@@ -70,4 +69,3 @@ The color and image values are just examples. All options default to HA's defaul
   cch-notify-indicator-color: "#00FFFF"
   cch-notify-text-color: brown
 ```
-</details>
