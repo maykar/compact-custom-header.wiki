@@ -1,9 +1,17 @@
 # Compact Custom Header
-Customize the Home Assistant header!
+<a href="https://www.buymeacoffee.com/FgwNR2l" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/black_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a><br>
 
-<img src="https://i.imgur.com/kz0gnZm.jpg" width="500px"><br>
+Customize the Home Assistant header!<br>
 
-<a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/FgwNR2l"><img src="https://www.buymeacoffee.com/assets/img/BMC-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px">Buy me a coffee to keep me going.</span></a>
+**Before:**<br>
+<img src="https://i.imgur.com/GnT85b0.png" width="400px"><br>
+**After:**<br>
+<img src="https://i.imgur.com/LeKHDCh.png" width="400px"><br>
+
+Things changed in after photo:
+* Options menu as clock.<br>
+* Notifications & voice icon moved into options menu.<br>
+* Background color black, active tab icon white, other icons grey, tab indicator transparent.<br>
 
 ### Features:
 * Compact design that removes header text.
