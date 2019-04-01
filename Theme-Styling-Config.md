@@ -1,8 +1,8 @@
 ### All style configuration is done in yaml/raw edit mode or from your [HA theme](https://github.com/maykar/compact-custom-header/wiki/Theme-Styling-Config#theme-variables).
 |NAME|DESCRIPTION|
 |-|-|
-|background_color|Change the header's background color. Uses any CSS that can be used with the CSS [background-color property](https://www.w3schools.com/cssref/pr_background-color.asp). This option must be set manually in yaml code (raw editor). Examples: `background_color: "#000"` or even `background_color: transparent`.
-|background_image|Give the header a background image. Uses any CSS that can be used with the CSS [background-image property](https://www.w3schools.com/cssref/pr_background-image.asp). This option must be set manually in yaml code (raw editor). Examples: `background_image: url("paper.gif")` or even `background_image: linear-gradient(red, yellow)`.
+|background_color|Change the header's background color. Uses any CSS that can be used with the CSS [background-color property](https://www.w3schools.com/cssref/pr_background-color.asp). Examples: `background_color: "#000"` or even `background_color: transparent`.
+|background_image|Give the header a background image. Uses any CSS that can be used with the CSS [background-image property](https://www.w3schools.com/cssref/pr_background-image.asp). Examples: `background_image: url("paper.gif")` or even `background_image: linear-gradient(red, yellow)`.
 |all_buttons_color|Set all buttons to one color. Acts as a fallback, if set to red and a button is set to blue with button_color then all buttons will be red except for that button.
 |button_color|Set the color of a single button. See example below.
 |all_tabs_color|Set all tabs to one color. Acts as a fallback, if set to red and one tab is set to blue with tab_color then all tabs will be red except for that one tab.
@@ -12,9 +12,9 @@
 |active_tab_color|Sets the color of the current tab's icon.
 
 ### Notes on styling config:
+* **You can use styling in your exceptions as well and have separate themes per user/device.**
 * **You may use any [valid CSS for colors](https://www.w3schools.com/cssref/pr_text_color.asp).**
 * **If using hex colors `#ffffff` be sure to enclose in quotes `"#ffffff"`.** 
-* **You can use styling in your exceptions as well and have separate themes per user/device.**
 
 <img src="https://i.imgur.com/t6VMKHf.png" width="400px"><br>
 **Ugly example to illustrate. The example below is the code that was used to make it.**
