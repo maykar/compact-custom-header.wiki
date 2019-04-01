@@ -12,12 +12,12 @@
 |active_tab_color|Sets the color of the current tab's icon.
 
 ### Notes on styling config:
-* **You can use styling in your exceptions as well and have separate themes per user/device.**
-* **You may use any [valid CSS for colors](https://www.w3schools.com/cssref/pr_text_color.asp).**
-* **If using hex colors `#ffffff` be sure to enclose in quotes `"#ffffff"`.** 
+* You can use styling in your exceptions as well and have separate themes per user/device.
+* You may use any [valid CSS for colors](https://www.w3schools.com/cssref/pr_text_color.asp).
+* If using hex colors `#ffffff` be sure to enclose in quotes `"#ffffff"`.
 
 <img src="https://i.imgur.com/t6VMKHf.png" width="400px"><br>
-**Ugly example to illustrate. The example below is the code that was used to make it.**
+Ugly example to illustrate.<br>The example below is the code that was used to make it.
 
 **Styling Example:**
   
