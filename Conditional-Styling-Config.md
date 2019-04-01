@@ -1,0 +1,56 @@
+**Conditional styles allow you to dynamically change styles for the header, buttons, and tabs depending on an entity's state.**
+
+**See full example below for use.**
+
+**entity:**
+* You may use any HA entity.
+* You can use "notifications" in place of an entity, this will return "true" when there are notifications and "false" otherwise.
+
+**condition:**
+* **state:** The state of the entity to match to trigger the change. Cannot be used with `above:` or `below:`
+* **above:** If the state returns a number, trigger change when above this number. Can be used with or without `below:`.
+* **below:** If the state returns a number, trigger change when below this number. Can be used with or without `above:`.
+
+**Items to style**
+* **background:** You can change the header's background color or image.
+* **tab:** You can change any tab's color, icon, or hide it completely.
+* **button:** You can change any button's color, icon, or hide it completely.
+
+**Styling**
+* **color:** Can use any CSS value that can be used with styling config.
+* **image:** Can use any CSS value that can be used with styling config.
+* **hide:** Set to true to hide the item.
+* **on_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition matches. Must be used with `off_icon:`.
+* **off_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition does not match. Must be used with `on_icon:`.
+
+## Example.
+```yaml
+- type: custom:compact-custom-header
+  main_config: true
+  conditional_styles:
+    - entity: input_boolean.boolean1
+      condition:
+        state: off        # When input_boolean is off...
+      background:         # change background image and...
+        image: url('/local/bg.jpg')
+      tab:                # change color and icon of tab 3
+        3:
+          on_icon: mdi:death-star
+          off_icon: mdi:death-star-variant
+          color: yellow
+    - entity: notifications
+      condition:
+        state: false      # When there are no notifications...
+      button:             # hide notifications button.
+        notifications:
+          hide: true
+    - entity: input_number.slider1
+      condition:          # When slider is between 10 & 20...
+        above: 10
+        below: 20
+      tab:                # change color and icon of tab 0.
+        0:
+          color: yellow
+          off_icon: mdi:emoticon-dead
+          on_icon: mdi:emoticon-excited
+```
