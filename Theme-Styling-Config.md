@@ -1,4 +1,4 @@
-### All style configuration is done in yaml/raw edit mode or from your [HA theme](https://github.com/maykar/compact-custom-header/wiki/_new#theme-variables).
+### All style configuration is done in yaml/raw edit mode or from your [HA theme](https://github.com/maykar/compact-custom-header/wiki/Theme-Styling-Config#theme-variables).
 |NAME|DESCRIPTION|
 |-|-|
 |background_color|Change the header's background color. Uses any CSS that can be used with the CSS [background-color property](https://www.w3schools.com/cssref/pr_background-color.asp). This option must be set manually in yaml code (raw editor). Examples: `background_color: "#000"` or even `background_color: transparent`.
