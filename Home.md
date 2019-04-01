@@ -13,7 +13,7 @@ Things changed in after photo:
 * Notifications & voice icon moved into options menu.<br>
 * Background color black, active tab icon white, other icons grey, tab indicator transparent.<br>
 
-### Features:
+## Features:
 * Compact design that removes header text.
 * Style or hide anything in the header.
 * Conditionally style the header based on the state of entities.
