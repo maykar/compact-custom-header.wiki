@@ -1,7 +1,19 @@
 * **Conditional styles allow you to dynamically change styles for the header, buttons, and tabs depending on an entity's state.**
 * **After editing conditional styles you should always refresh the page or do a "hard refresh" (Ctrl + Shift + R)**
 * **Conditional styles may be used inside exceptions.**
-* **[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#example)**
+* **[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#full-example)**
+
+## Example:
+
+```yaml
+  conditional_styles:
+    - entity: input_boolean.boolean1    # entity to watch
+      condition:                     
+        state: off                      # condition to match
+      button:                           # type of item to style
+        menu:                           # item to style
+          color: yellow                 # what to style
+```
 
 **entity:**
 * You may use any HA entity.
@@ -24,7 +36,7 @@
 * **on_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition matches. Must be used with `off_icon:` (button or tab).
 * **off_icon:** The [mdi icon](https://materialdesignicons.com/) to use when condition does not match. Must be used with `on_icon:` (button or tab).
 
-## Example.
+## Full Example.
 ```yaml
 - type: custom:compact-custom-header
   main_config: true
