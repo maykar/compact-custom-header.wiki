@@ -1,6 +1,6 @@
 **Conditional styles allow you to dynamically change styles for the header, buttons, and tabs depending on an entity's state.**
 
-**See full example below for use.**
+**[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#example)**
 
 **entity:**
 * You may use any HA entity.
