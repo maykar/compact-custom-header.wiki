@@ -1,6 +1,7 @@
 * **Conditional styles allow you to dynamically change styles for the header, buttons, and tabs depending on an entity's state.**
 * **After editing conditional styles you should always refresh the page or do a "hard refresh" (Ctrl + Shift + R)**
 * **Conditional styles may be used inside exceptions.**
+* **All conditional style configuration is done in yaml/raw edit mode.**
 * **[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#full-example)**
 
 ## Example:
