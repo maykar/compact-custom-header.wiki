@@ -78,3 +78,24 @@ views:
 ```
 </details>
 </details>
+
+## Configuration Caching:
+
+Since it is required for this card to be placed on each view, caching is used so that you only need to configure the card in the first view.
+
+Set the compact-custom-header config in the first Lovelace view as the "main config" by using `main_config: true` or by using the toggle in the editor. Then set all of your config in the first (main_config) view.
+
+**Example:**
+
+```yaml
+views:
+- title: First View Example
+  cards:
+  - type: custom:compact-custom-header
+    main_config: true
+```
+
+
+You may clear the cache by clicking the button on the bottom of the editor or by adding "?clear_cch_cache" to the end of your URL.
+
+**Example:** `http://192.168.1.42:8123/lovelace/0?clear_cch_cache`
