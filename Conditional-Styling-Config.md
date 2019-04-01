@@ -15,11 +15,11 @@
           color: yellow                 # what to style
 ```
 
-**entity:**
+**Entity:**
 * You may use any HA entity.
 * You can use "notifications" in place of an entity, this will return "true" when there are notifications and "false" otherwise.
 
-**condition:**
+**Condition:**
 * **state:** The state of the entity to match to trigger the change. Cannot be used with `above:` or `below:`
 * **above:** If the state returns a number, trigger change when above this number. Can be used with or without `below:`.
 * **below:** If the state returns a number, trigger change when below this number. Can be used with or without `above:`.
