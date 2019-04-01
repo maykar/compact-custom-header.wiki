@@ -49,7 +49,7 @@
 ```
 
 ## Theme Variables
-You can also style CCH from your HA theme's YAML to make it easier to share and make it lighter on your lovelace config. All styling options are available with the exception of single tab colors. Options set in the config of the card will override these options.
+You can also style CCH from your HA theme's YAML to make it easier to share and lighter on your lovelace config. All styling options are available with the exception of single tab colors. Options set in the config of the card will override these options.
 
 **Theme Variables Example:**<br>
 The color and image values are just examples.<br>
