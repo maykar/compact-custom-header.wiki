@@ -42,6 +42,7 @@ views:
   <summary><b>Installation and tracking with custom_updater:</b></summary>
 
 1. Make sure the [custom_updater](https://github.com/custom-components/custom_updater) component is installed and working.
+
 2. Configure Lovelace to load the card.
 
 ```yaml
@@ -51,7 +52,9 @@ resources:
 ```
 
 3. Run the service `custom_updater.check_all` or click the "CHECK" button if you use the tracker-card.
+
 4. Refresh the website.
+
 5. Add the following into every view under "cards:" (See panel view example below for views with `panel: true`).
 
 ```yaml
