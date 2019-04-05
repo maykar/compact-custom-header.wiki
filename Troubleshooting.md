@@ -2,7 +2,7 @@ Please, read through this guide and search the [HA forum thread](https://communi
 
 Many issues are solved by clearing your cache and refreshing the page.
 
-Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki as well as [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) for solutions to common problems.
+Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki as well as [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) for solutions to common problems and installation of custom cards.
 
 See the ["Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting#breaking-changes) section for important changes you may have missed.
 
