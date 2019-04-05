@@ -4,7 +4,7 @@ Many issues are solved by clearing your cache and refreshing the page.
 
 Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki as well as [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) for solutions to common problems.
 
-See the "Important Breaking Changes" section for important changes you may have missed.
+See the ["Important Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting#important-breaking-changes) section for important changes you may have missed.
 
 When posting issues here or on the forums always include:
 * The browser you are using
