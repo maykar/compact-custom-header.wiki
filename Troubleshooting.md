@@ -10,7 +10,7 @@ When posting issues here or on the forums always include:
 * The browser you are using
 * Home Assistant version
 * The config & resources section of your Lovelace code for this card
-* Any errors in the HA logs or in your browser’s Dev-Tools (F12) pertaining to this card.
+* Any errors in the HA logs or in your browser’s Dev-Tools (F12) pertaining to this card
 
 ### Breaking Changes:
 
