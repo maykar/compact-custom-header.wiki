@@ -13,6 +13,9 @@ When posting issues here or on the forums always include:
 * Any errors in the HA logs or in your browser’s Dev-Tools (F12) pertaining to this card.
 
 ### Breaking Changes:
-* 1.0.0b0 - Complete rewrite of card. Card is now `type: module`. See wiki for all config changes.
-* 0.2.8 - Tabs now start with 0 instead of 1 to match default lovelace URL numbering
+
+|Version|Date|Breaking Change|
+|:-|:-|:-|
+|1.0.0b0|Feb. 10, 2019|Complete rewrite of card. Card is now **"type: module"** and most config options have changed.
+|0.2.8|Jan. 22, 2019|**Tab numbering** in config options now starts at 0 to match Lovelace URLs.
 
