@@ -16,7 +16,7 @@ When posting issues here or on the forums always include:
 
 |Version|Date|Breaking Change|
 |:-|:-|:-|
-|1.0.2b9|Apr. 6 2019|The config options **“background _image” and “background_color” have been replaced** with just “background”, you can use the same options as before like background: "#000" or background: url('/local/image.jpg' , but can now do things like background: "#000 url('/local/image.jpg') right.
+|1.0.2b9|Apr. 6 2019|The config options **“background _image” and “background_color”** have been replaced with just “background”, you can use the same options as before like background: "#000" or background: url('/local/image.jpg' , but can now do things like background: "#000 url('/local/image.jpg') right.
 |1.0.0b0|Feb. 10, 2019|Complete rewrite of card. Card is now **"type: module"** and most config options have changed.
 |0.2.8|Jan. 22, 2019|**Tab numbering** in config options now starts at 0 to match Lovelace URLs.
 
