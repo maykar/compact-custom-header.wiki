@@ -45,10 +45,9 @@
   conditional_styles:
     - entity: input_boolean.boolean1
       condition:
-        state: off        # When input_boolean is off...
-      background:         # change background image and...
-        image: url('/local/bg.jpg')
-      tab:                # change color and icon of tab 3
+        state: off                      # When input_boolean is off...
+      background: url('/local/bg.jpg')  # change background image and...
+      tab:                              # change color and icon of tab 3
         3:
           on_icon: mdi:death-star
           off_icon: mdi:death-star-variant
