@@ -1,8 +1,7 @@
 ### All style configuration is done in yaml/raw edit mode or from your [HA theme](https://github.com/maykar/compact-custom-header/wiki/Theme-Styling-Config#theme-variables).
 |NAME|DESCRIPTION|
 |-|-|
-|background_color|Change the header's background color. Uses any CSS that can be used with the CSS [background-color property](https://www.w3schools.com/cssref/pr_background-color.asp). Examples: `background_color: "#000"` or even `background_color: transparent`.
-|background_image|Give the header a background image. Uses any CSS that can be used with the CSS [background-image property](https://www.w3schools.com/cssref/pr_background-image.asp). Examples: `background_image: url("paper.gif")` or even `background_image: linear-gradient(red, yellow)`.
+|background|Change the header's background color or image. Uses any CSS that can be used with the CSS [background-color property](https://www.w3schools.com/cssref/pr_background-color.asp), [background-image property](https://www.w3schools.com/cssref/pr_background-image.asp), or [background property](https://www.w3schools.com/cssref/css3_pr_background.asp). Examples: `background: "#000"` or even `background: url("paper.gif")`.
 |all_buttons_color|Set all buttons to one color. Acts as a fallback, if set to red and a button is set to blue with button_color then all buttons will be red except for that button.
 |button_color|Set the color of a single button. See example below.
 |all_tabs_color|Set all tabs to one color. Acts as a fallback, if set to red and one tab is set to blue with tab_color then all tabs will be red except for that one tab.
@@ -23,8 +22,7 @@ Ugly example to illustrate.<br>The example below is the code that was used to ma
   
 ```yaml
 - type: 'custom:compact-custom-header'
-  background_color: transparent # header background color
-  background_image: url("https://goo.gl/M3Dsf2") # header background image
+  background: transparent url("https://goo.gl/M3Dsf2") # header with background image & transparent as color
   all_buttons_color: green # color of all buttons unless set in button_color
   button_color:
     menu: rgb(255,192,203)
@@ -56,8 +54,7 @@ The color and image values are just examples.<br>
 All options default to HA's default values if not set here or in config.
 
 ```yaml
-  cch-background-color: transparent
-  cch-background-image: url("https://goo.gl/M3Dsf2")
+  cch-background: url("https://goo.gl/M3Dsf2")
   cch-all-buttons-color: blue
   cch-button-color-menu: green
   cch-button-color-notifications: yellow
