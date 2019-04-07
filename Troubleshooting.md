@@ -1,6 +1,6 @@
 Please, read through this guide and search the [HA forum thread](https://community.home-assistant.io/t/compact-custom-header) and [Github issues](https://github.com/maykar/compact-custom-header/issues?utf8=%E2%9C%93&q=) (open and closed) for your issue before posting to the forums or submitting an issue on Github.
 
-Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki and ["Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting#breaking-changes) section for important changes you may have missed.
+Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki and ["Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki#breaking-changes) section for important changes you may have missed.
 
 Many issues are solved by clearing your cache and refreshing the page.
 
@@ -11,12 +11,4 @@ When posting issues here or on the forums always include:
 * Home Assistant version
 * The config & resources section of your Lovelace code for this card
 * Any errors in the HA logs and in your browser’s Dev-Tools (F12) pertaining to this card
-
-### Breaking Changes:
-
-|Version|Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Breaking Change|
-|:-|:-|:-|
-|1.0.2b9|Apr. 6, 2019|**“background _image”** and **“background_color”** have been replaced with just “background”.
-|1.0.0b0|Feb. 10, 2019|Complete rewrite of card. Card is now **"type: module"** and most config options have changed.
-|0.2.8|Jan. 22, 2019|**Tab numbering** in config options now starts at 0 to match Lovelace URLs.
 
