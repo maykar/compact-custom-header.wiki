@@ -1,4 +1,4 @@
-Please, read through this guide and search the [HA forum thread](https://community.home-assistant.io/t/compact-custom-header) and [Github issues](https://github.com/maykar/compact-custom-header/issues?utf8=%E2%9C%93&q=) (open and closed) before posting to the forums or submitting an issue on Github.
+Please, read through this guide and search the [HA forum thread](https://community.home-assistant.io/t/compact-custom-header) and [Github issues](https://github.com/maykar/compact-custom-header/issues?utf8=%E2%9C%93&q=) (open and closed) for your issue before posting to the forums or submitting an issue on Github.
 
 Many issues are solved by clearing your cache and refreshing the page.
 
