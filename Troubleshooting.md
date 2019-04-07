@@ -1,10 +1,10 @@
 Please, read through this guide and search the [HA forum thread](https://community.home-assistant.io/t/compact-custom-header) and [Github issues](https://github.com/maykar/compact-custom-header/issues?utf8=%E2%9C%93&q=) (open and closed) for your issue before posting to the forums or submitting an issue on Github.
 
+Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki and ["Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting#breaking-changes) section for important changes you may have missed.
+
 Many issues are solved by clearing your cache and refreshing the page.
 
-Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki and [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for solutions to common problems and installation of custom cards.
-
-See the ["Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting#breaking-changes) section for important changes you may have missed.
+[@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for installation of custom cards and solutions to common problems.
 
 When posting issues here or on the forums always include:
 * The browser you are using
