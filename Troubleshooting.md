@@ -6,7 +6,7 @@ Be sure to read through the ["Important Notes"](https://github.com/maykar/compac
 
 **Many issues are solved by clearing your cache and refreshing the page.**
 
-**Disable CCH to see if your issue still exists without it. I've received quite a few issues that were not related to CCH at all.**
+**Disable CCH to see if your issue still exists without it to rule out other sources.**
 
 When posting issues here or on the forums always include:
 * The browser you are using
