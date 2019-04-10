@@ -4,6 +4,8 @@ Be sure to read through the ["Important Notes"](https://github.com/maykar/compac
 
 Many issues are solved by clearing your cache and refreshing the page.
 
+Disable CCH to be sure that your issue is actually caused by CCH. I've received quite a few issues that were not related to CCH at all.
+
 [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for installation of custom cards and solutions to common problems.
 
 When posting issues here or on the forums always include:
