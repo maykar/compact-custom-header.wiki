@@ -2,11 +2,11 @@ Please, read through this guide and search the [HA forum thread](https://communi
 
 Be sure to read through the ["Important Notes"](https://github.com/maykar/compact-custom-header/wiki#important-notes) section of the Wiki and ["Breaking Changes"](https://github.com/maykar/compact-custom-header/wiki#breaking-changes) section for important changes you may have missed.
 
+[@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for installation of custom cards and solutions to common problems.
+
 **Many issues are solved by clearing your cache and refreshing the page.**
 
 **Disable CCH to see if your issue still exists without it. I've received quite a few issues that were not related to CCH at all.**
-
-[@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for installation of custom cards and solutions to common problems.
 
 When posting issues here or on the forums always include:
 * The browser you are using
