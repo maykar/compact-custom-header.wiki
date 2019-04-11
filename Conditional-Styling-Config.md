@@ -3,7 +3,7 @@
 * **Conditional styles may be used inside exceptions.**
 * **All conditional style configuration is done in yaml/raw edit mode.**
 * **In order to keep important tab style changes visible, active tab styling is disabled when using conditional styling on tabs.**
-* **[See full example below for use.](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config/_edit#full-example)**
+* **[See full example below for use.](#full-example)**
 
 ## Example:
 
