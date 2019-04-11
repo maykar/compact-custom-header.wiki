@@ -17,7 +17,7 @@
 |hide_tabs|string|||Comma-seperated list of tab numbers to hide. Do not use with show_tabs.|
 |show_tabs|string|||Comma-seperated list of tab numbers to show, all others hidden. Do not use with hide_tabs.|
 |redirect|boolean|true||Toggles auto redirecting from a hidden tab to a visible tab.|
-|exception||||Allows for different configs when exceptions are met, see "Exception Config" below.
+|exception||||Allows for different configs when exceptions are met, see [Exception Config](https://github.com/maykar/compact-custom-header/wiki/Exception-Config).
 
 ### Button Config:
 
