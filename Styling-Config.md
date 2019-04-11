@@ -9,6 +9,7 @@
 |notify_indicator_color|Sets the color of the new notification indicator.
 |notify_text_color|Sets the color of the number of new notifications inside the indicator.
 |active_tab_color|Sets the color of the current tab's icon.
+|conditional_styles|Dynamically change styles depending on an entity's state, see [Conditional Styling](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config).
 
 ### Notes on styling config:
 * You can use styling in your exceptions as well and have separate themes per user/device.
