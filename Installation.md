@@ -79,6 +79,8 @@ views:
 </details>
 </details>
 
+This card may not work on some devices like Fire Tablet or older/unsupported browsers. User @pjv maintains a legacy version of CCH for those devices found here: [Lovelace Compact Custom Header for old devices](https://gist.github.com/pjv/521073b982e37418339afbf420691310). **I do not offer support for this method**.
+
 ## Configuration Caching:
 
 Since it is required for this card to be placed on each view, caching is used so that you only need to configure the card in the first view.
