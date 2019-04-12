@@ -4,7 +4,7 @@ Be sure to read through the ["Important Notes"](https://github.com/maykar/compac
 
 [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for installation of custom cards and solutions to common problems.
 
-This card may not work on some older/unsupported browsers. User @pjv maintains a version of CCH for those cases found here: [Lovelace Compact Custom Header for old devices](https://gist.github.com/pjv/521073b982e37418339afbf420691310). **I do not offer support for this method**.
+This card may not work on some older/unsupported browsers. User @pjv maintains a version of CCH for those cases, found here: [Lovelace Compact Custom Header for old devices](https://gist.github.com/pjv/521073b982e37418339afbf420691310). **I do not offer support for this method**.
 
 **Many issues are solved by clearing your cache and refreshing the page.**
 
