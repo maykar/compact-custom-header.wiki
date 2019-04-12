@@ -15,7 +15,7 @@ resources:
     type: module
 ```
 
-3. Add the following into every view under "cards:" (See panel view example below for views with `panel: true`).
+3. Add compact-custom-header as a card to **ALL** views. (See panel view example below for views with `panel: true`).
 
 ```yaml
 - type: custom:compact-custom-header
@@ -55,7 +55,7 @@ resources:
 
 4. Refresh the website.
 
-5. Add the following into every view under "cards:" (See panel view example below for views with `panel: true`).
+5. Add compact-custom-header as a card to **ALL** views. (See panel view example below for views with `panel: true`). (See panel view example below for views with `panel: true`).
 
 ```yaml
 - type: custom:compact-custom-header
