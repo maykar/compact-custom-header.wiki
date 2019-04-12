@@ -79,7 +79,7 @@ views:
 </details>
 </details>
 
-This card may not work on some older/unsupported browsers. User @pjv maintains a version of CCH for those cases found here: [Lovelace Compact Custom Header for old devices](https://gist.github.com/pjv/521073b982e37418339afbf420691310). **I do not offer support for this method**.
+This card may not work on some older/unsupported browsers. User @pjv maintains a version of CCH for those cases, found here: [Lovelace Compact Custom Header for old devices](https://gist.github.com/pjv/521073b982e37418339afbf420691310). **I do not offer support for this method**.
 
 ## Configuration Caching:
 
