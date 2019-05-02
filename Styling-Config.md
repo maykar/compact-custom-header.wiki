@@ -5,7 +5,7 @@
 |all_buttons_color|Set all buttons to one color. Acts as a fallback, if set to red and a button is set to blue with button_color then all buttons will be red except for that button.
 |button_color|Set the color of a single button. See example below.
 |all_tabs_color|Set all tabs to one color. Acts as a fallback, if set to red and one tab is set to blue with tab_color then all tabs will be red except for that one tab.
-|button_color|Set the color of a single tab. See example below.
+|tab_color|Set the color of a single tab. See example below.
 |notify_indicator_color|Sets the color of the new notification indicator.
 |notify_text_color|Sets the color of the number of new notifications inside the indicator.
 |active_tab_color|Sets the color of the current tab's icon.
