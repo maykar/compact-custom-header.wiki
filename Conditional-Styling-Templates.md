@@ -26,7 +26,7 @@ Example:
           1:
           - display: >  # Show or hide buttons or tabs.
               if (entity["media_player.living_room"].state == "off") "hide";
-              else if (entity["media_player.living_room"].state == "on") "show";
+              else if (entity["media_player.living_room"].state == "playing") "show";
       - button:
           menu:  # Button to style. `menu`, `notifications`, `options`, or `voice`.
             - icon: >
