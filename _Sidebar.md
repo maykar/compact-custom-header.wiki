@@ -1,6 +1,8 @@
 * [Installation](https://github.com/maykar/compact-custom-header/wiki/Installation)
 * [Main Config](https://github.com/maykar/compact-custom-header/wiki/Main-Config-Options)
+  * [Swipe Nav Config](https://github.com/maykar/compact-custom-header/wiki/Swipe-Navigation)
   * [Exception Config](https://github.com/maykar/compact-custom-header/wiki/Exception-Config)
   * [Styling Config](https://github.com/maykar/compact-custom-header/wiki/Styling-Config)
   * [Conditional Styling Config](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config)
+  * [Conditional Styling Templates](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Templates)
 * [Troubleshooting](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting)
