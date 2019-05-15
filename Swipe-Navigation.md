@@ -6,6 +6,7 @@ You can enable swipe navigation between your Lovelace views.
 
 |NAME|TYPE|DEFAULT|DESCRIPTION|
 |-|-|-|-|
+|swipe|boolean|false|Toggle swiping on or off.
 |swipe_amount|number|15|Percent of the screen required for a swipe.
 |swipe_animate|string|none|Animation to use between swipes. Can be `none`, `swipe`, `fade`, or `flip`
 |swipe_skip|list||Comma seperated list of tabs to skip.<br>e.g.,`5,6,7,8,13,15` Can also use ranges like this `5 to 8,13,15`
