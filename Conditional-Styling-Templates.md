@@ -1,4 +1,3 @@
-# Conditional Styling Templates
 
 You can use JavaScript for complex conditional styling of header background, tabs, and buttons.
 Tabs and buttons can style `icon`, `color`, and `display` (display will `show` or `hide` buttons or tabs).
