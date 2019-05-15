@@ -1,4 +1,4 @@
-**You can configure every option using the built in card editor with the exception of `date_locale`, styling options, and conditional styling options.**
+**You can configure every option using the built in card editor with the exception of `date_locale`, `default_tab`, styling options, and conditional styling options.**
 
 |NAME|TYPE|DEFAULT|ICON|DESCRIPTION|
 |-|-|-|-|-|
@@ -14,9 +14,10 @@
 |clock_am_pm|boolean|true||Display or hide the AM/PM indicator on 12 hour clock.
 |clock_date|boolean|false||Adds a date below the clock.|
 |date_locale|string|||By default the date format/language is set to your HA preference, this option allows you to override that with [locale codes](http://download1.parallels.com/SiteBuilder/Windows/docs/3.2/en_US/sitebulder-3.2-win-sdk-localization-pack-creation-guide/30801.htm). This option must be set manually in yaml code (raw editor). Example `date_locale: en-gb`.
-|hide_tabs|string|||Comma-seperated list of tab numbers to hide. Do not use with show_tabs.|
-|show_tabs|string|||Comma-seperated list of tab numbers to show, all others hidden. Do not use with hide_tabs.|
+|hide_tabs|string|||Comma-seperated list of tab numbers to hide. Do not use with show_tabs.<br>e.g.,`5,6,7,8,13,15` Can also use ranges like this `5 to 8,13,15`|
+|show_tabs|string|||Comma-seperated list of tab numbers to show, all others hidden. Do not use with hide_tabs.<br>e.g.,`5,6,7,8,13,15` Can also use ranges like this `5 to 8,13,15`|
 |redirect|boolean|true||Toggles auto redirecting from a hidden tab to a visible tab.|
+|default_tab|number|||Tab number to start on when navigating to `/lovelace/` for the first time.
 |exception||||Allows for different configs when exceptions are met, see [Exception Config](https://github.com/maykar/compact-custom-header/wiki/Exception-Config).
 
 ### Button Config:
