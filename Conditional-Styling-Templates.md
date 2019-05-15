@@ -10,7 +10,7 @@ Example:
 - type: custom:compact-custom-header
   main_config: true
   conditional_styles:
-    template:
+  - template:
       - background: >  # Style the header's background can use CSS colors or background images.
           if (entity["input_boolean.living_room"].state == "off") "#000";
           else if (entity["input_boolean.living_room"].state == "on") "url('/local/bg.jpg')";
