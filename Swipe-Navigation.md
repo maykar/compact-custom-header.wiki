@@ -1,4 +1,3 @@
-# Swipe Navigation
 
 You can enable swipe navigation between your Lovelace views.
 
