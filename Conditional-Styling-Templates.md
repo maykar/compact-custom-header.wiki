@@ -4,7 +4,11 @@ Tabs and buttons can style `icon`, `color`, and `display` (display will `show` o
 
 Formatting is VERY important here.
 
-Refresh after editing config.
+* **After editing conditional styles you should always refresh the page or do a "hard refresh" (Ctrl + Shift + R)**
+* **Conditional styles may be used inside exceptions.**
+* **All conditional style configuration is done in yaml/raw edit mode.**
+* **In order to keep important tab style changes visible, active tab styling is disabled when using conditional styling on tabs.**
+* **If styling an icon, the view must already have an icon associated with it and not just a title.**
 
 Example:
 ```yaml
