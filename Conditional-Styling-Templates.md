@@ -20,7 +20,7 @@ Example:
           - icon: >  # MDI icon for tab or button.
               if (entity["device_tracker.galaxys8"].state == "home") "mdi:account";
               else "mdi:account-off";
-          - color: >  # MDI icon for tab or button.
+          - color: >  # Color for tab or button icon.
               if (entity["device_tracker.galaxys8"].state == "home") "blue";
               else if (entity["device_tracker.galaxys8"].state == "not_home") "#ffffff";
       - tab:
