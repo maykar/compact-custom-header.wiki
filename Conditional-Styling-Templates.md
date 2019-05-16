@@ -26,7 +26,7 @@ Example:
               else "mdi:account-off";
           - color: >  # Color for tab or button icon.
               if (entity["device_tracker.galaxys8"].state == "home") "blue";
-              else if (entity["device_tracker.galaxys8"].state == "not_home") "#ffffff";
+              else "#ffffff";
       - tab:
           1:
             display: >  # Show or hide buttons or tabs.
