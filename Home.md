@@ -1,12 +1,12 @@
 ## Compact Custom Header
-* [Installation](https://github.com/maykar/compact-custom-header/wiki/Installation)
-* [Main Config](https://github.com/maykar/compact-custom-header/wiki/Main-Config-Options)
-  * [Swipe Nav Config](https://github.com/maykar/compact-custom-header/wiki/Swipe-Navigation)
-  * [Exception Config](https://github.com/maykar/compact-custom-header/wiki/Exception-Config)
-  * [Styling Config](https://github.com/maykar/compact-custom-header/wiki/Styling-Config)
-  * [Conditional Styling Config](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config)
-  * [Conditional Styling Templates](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Templates)
-* [Troubleshooting](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting)
+* [**Installation**](https://github.com/maykar/compact-custom-header/wiki/Installation)
+* [**Main Config**](https://github.com/maykar/compact-custom-header/wiki/Main-Config-Options)
+  * [**Swipe Nav Config**](https://github.com/maykar/compact-custom-header/wiki/Swipe-Navigation): Enable and configure swipe navigation.
+  * [**Exception Config**](https://github.com/maykar/compact-custom-header/wiki/Exception-Config): Per user/device config.
+  * [**Styling Config**](https://github.com/maykar/compact-custom-header/wiki/Styling-Config): Style the header.
+  * [**Conditional Styling Config**](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Config): Conditionally Style the header.
+  * [**Conditional Styling Templates**](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Templates): Complex Conditional styling.
+* [**Troubleshooting**](https://github.com/maykar/compact-custom-header/wiki/Troubleshooting)
 
 ### Breaking Changes:
 
