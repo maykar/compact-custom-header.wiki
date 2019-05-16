@@ -11,7 +11,7 @@ Example:
 - type: custom:compact-custom-header
   main_config: true
   conditional_styles:
-  - template:
+    template:
       - background: >  # Style the header's background can use CSS colors or background images.
           if (entity["input_boolean.living_room"].state == "off") "#000";
           else if (entity["input_boolean.living_room"].state == "on") "url('/local/bg.jpg')";
@@ -25,12 +25,12 @@ Example:
               else if (entity["device_tracker.galaxys8"].state == "not_home") "#ffffff";
       - tab:
           1:
-          - display: >  # Show or hide buttons or tabs.
+            display: >  # Show or hide buttons or tabs.
               if (entity["media_player.living_room"].state == "off") "hide";
               else if (entity["media_player.living_room"].state == "playing") "show";
       - button:
           menu:  # Button to style. `menu`, `notifications`, `options`, or `voice`.
-            - icon: >
-                if (entity["device_tracker.galaxys8"].state == "home") "blue";
-                else if (entity["device_tracker.galaxys8"].state == "not_home") "#ffffff";
+            icon: >
+              if (entity["device_tracker.galaxys8"].state == "home") "blue";
+              else if (entity["device_tracker.galaxys8"].state == "not_home") "#ffffff";
 ```
