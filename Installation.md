@@ -15,7 +15,7 @@ resources:
     type: module
 ```
 
-3. Add compact-custom-header as a card to **ALL** views. (See panel view example below for views with `panel: true`).
+3. Add compact-custom-header as a card to **EVERY** view and all config will go in your first view, see [Config Caching](https://github.com/maykar/compact-custom-header/wiki/Installation#configuration-caching) below for more info. See panel view example below for how to the card to views with `panel: true`.
 
 ```yaml
 - type: custom:compact-custom-header
@@ -55,7 +55,7 @@ resources:
 
 4. Refresh the website.
 
-5. Add compact-custom-header as a card to **ALL** views. (See panel view example below for views with `panel: true`). (See panel view example below for views with `panel: true`).
+5. Add compact-custom-header as a card to **EVERY** view and all config will go in your first view, see [Config Caching](https://github.com/maykar/compact-custom-header/wiki/Installation#configuration-caching) below for more info. See panel view example below for how to the card to views with `panel: true`.
 
 ```yaml
 - type: custom:compact-custom-header
