@@ -16,3 +16,10 @@ When posting issues here or on the forums always include:
 * The config & resources section of your Lovelace code for this card
 * Any errors in the HA logs and in your browser’s Dev-Tools (F12) pertaining to this card
 
+# Common issues:
+
+**Header overlaps the cards in the view:**<br>
+This usually happens when the card isn't added to every view, read over the [installation instructions](https://github.com/maykar/compact-custom-header/wiki/Installation).
+
+**Error when conditionally styling a tab's icon:**<br>
+Make sure the tab already has an icon and not just a title.
