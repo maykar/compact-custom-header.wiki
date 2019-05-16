@@ -1,5 +1,5 @@
 Conditional styling allows for simple dynamic styling of the header, buttons, and tabs depending on an entity's state.
-For more complex conditions (multiple conditions for one element, using entity attributes, etc.) use [conditional styling templates](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Templates).
+For more complex conditions (multiple conditions for one element, using entity attributes, dynamically hiding tabs, etc.) use [conditional styling templates](https://github.com/maykar/compact-custom-header/wiki/Conditional-Styling-Templates).
 
 * **After editing conditional styles you should always refresh the page or do a "hard refresh" (Ctrl + Shift + R)**
 * **Conditional styles may be used inside exceptions.**
