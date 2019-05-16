@@ -1,5 +1,5 @@
 
-You can enable swipe navigation between your Lovelace views.
+You can enable swipe navigation between your Lovelace views. For now this can only be configured in yaml/raw edit mode.
 
 ## Config:
 
