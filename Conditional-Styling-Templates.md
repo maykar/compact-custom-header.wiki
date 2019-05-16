@@ -4,6 +4,8 @@ Tabs and buttons can style `icon`, `color`, and `display` (display will `show` o
 
 Formatting is VERY important here.
 
+Refresh after editing config.
+
 Example:
 ```yaml
 - type: custom:compact-custom-header
