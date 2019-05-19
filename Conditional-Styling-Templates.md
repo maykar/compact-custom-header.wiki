@@ -2,9 +2,9 @@
 You can use JavaScript for complex conditional styling of header background, tabs, and buttons.
 Tabs and buttons can style `icon`, `color`, and `display` (display will `show` or `hide` buttons or tabs).<br><br>
 **All templates must return a string.**
-* Icon templates need to return an mdi icon: `"mdi:account-off"`.
-* Color templates must return a valid css color: `"red"` or `"#ff0000"` or `"rgb(255, 0, 0)"` etc.
-* Background template must return a valid background css color or image property: `"#000000:` or `"rgb(255, 0, 0)"` or `"url("/local/background.jpg")"` etc.
+* Icon templates need to return a MDI icon: `"mdi:account-off"`.
+* Color templates must return any valid CSS color: `"red"` or `"#ff0000"` or `"rgb(255, 0, 0)"` etc.
+* Background template must return any valid background CSS color or image property: `"#000000:` or `"rgb(255, 0, 0)"` or `"url("/local/background.jpg")"` etc.
 
 Formatting is **VERY** important here.
 
