@@ -4,6 +4,7 @@ Tabs and buttons can style `icon`, `color`, and `display` (display will `show` o
 **All templates must return a string.**
 * Icon templates need to return a MDI icon: `"mdi:account-off"`.
 * Color templates must return any valid CSS color: `"red"` or `"#ff0000"` or `"rgb(255, 0, 0)"` etc.
+* Display templates must return either `"show"` or `"hide"`
 * Background template must return any valid background CSS color or image property: `"#000000:` or `"rgb(255, 0, 0)"` or `"url("/local/background.jpg")"` etc.
 
 Formatting is **VERY** important here.
