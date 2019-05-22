@@ -1,4 +1,4 @@
-* There are 2 methods of installation: Manual or with [Custom_Updater](https://github.com/custom-components/custom_updater). Follow only one of these methods.
+* There are 3 methods of installation: Manual, with [HACS](https://github.com/custom-components/hacs) or with [Custom_Updater](https://github.com/custom-components/custom_updater). Follow only one of these methods.
 * [@thomasloven's lovelace guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins) is a great resource for installation of cards in lovelace and issues.
 * You may need to have `javascript_version: latest` in your `configuration.yaml` under `frontend:`.
 
@@ -16,6 +16,46 @@ resources:
 ```
 
 3. Add compact-custom-header as a card to **EVERY** view and all config will go in your first view, see [Config Caching](https://github.com/maykar/compact-custom-header/wiki/Installation#configuration-caching) below for more info. See panel view example below for how to the card to views with `panel: true`.
+
+```yaml
+- type: custom:compact-custom-header
+```
+
+<details>
+  <summary><b>Panel View Example:</b></summary>
+
+To use with panel view you need to place this card inside a "container card" with the panel card (vertical stack card, layout-card, etc.), otherwise this card isn't "displayed" and won't load. Placing this card at the end of the vertical stack can help with some spacing issues.
+
+```yaml
+views:
+- title: Panel View Example
+  panel: true
+  cards:
+  - type: vertical-stack
+    cards:
+    - type: another-card
+    - type: custom:compact-custom-header
+```
+</details>
+</details>
+<details>
+  <summary><b>Installation and tracking HACS:</b></summary>
+
+1. Add `https://github.com/maykar/compact-custom-header` to your Custom Plugin Repos.
+
+2. Go to "store", search for compact-custom-header, click "Manage", then install.
+
+3. Configure Lovelace to load the card:
+
+```yaml
+resources:
+  - url: /community_plugin/compact-custom-header/compact-custom-header.js
+    type: module
+```
+
+4. Refresh the Lovelace page.
+
+5. Add compact-custom-header as a card to **EVERY** view and all config will go in your first view, see [Config Caching](https://github.com/maykar/compact-custom-header/wiki/Installation#configuration-caching) below for more info. See panel view example below for how to the card to views with `panel: true`.
 
 ```yaml
 - type: custom:compact-custom-header
