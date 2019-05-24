@@ -17,6 +17,9 @@
 |hide_tabs|string|||Comma-seperated list of tab numbers to hide. Do not use with show_tabs.<br>e.g.,`5,6,7,8,13,15` Can also use ranges like this `5 to 8,13,15`|
 |show_tabs|string|||Comma-seperated list of tab numbers to show, all others hidden. Do not use with hide_tabs.<br>e.g.,`5,6,7,8,13,15` Can also use ranges like this `5 to 8,13,15`|
 |redirect|boolean|true||Toggles auto redirecting from a hidden tab to a visible tab.|
+|sidebar_swipe|boolean|true||Toggle ability to swipe open sidebar on mobile.
+|sidebar_closed|boolean|false||If sidebar was previously open, close on load.
+|kiosk_mode|boolean|false||Turns off `sidebar_swipe`, turns on `sidebar_closed`, and hides the header.
 |default_tab|number|||Tab number to start on when navigating to `/lovelace/` for the first time.
 |exception||||Allows for different configs when exceptions are met, see [Exception Config](https://github.com/maykar/compact-custom-header/wiki/Exception-Config).
 
